@@ -1,14 +1,16 @@
 # End Points
 - [Authentication](#authentication-local)
-- [Authentication](#authentication-local)
-- [Authentication](#authentication-local)
-- [Authentication](#authentication-local)
-- [Authentication](#authentication-local)
+- [Authors](#authors)
+- [Posts](#posts)
+- [Likes](#likes)
+- [Followers](#followers)
+- [Inbox](#inbox)
+- [Friends](#friends)
 
 🔶 - requires authentication with JWT (JSON Web Tokens). Token is given in a HTTP response when author is initially registered.
 **NOTE:** Fields with a bracket next to them indicates their default values. If not stated, assume the default will be blank/empty string (this only applies for optional fields, required fields are just that; they cannot be blank) 
 
-## Authentication (local)
+# Authentication (local)
 `/service/auth/register` 
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
@@ -73,7 +75,7 @@ Example response:
 Note here that the field `refresh` should be sent through the body, and is the token that is from the 'refresh' field received when registering/logging in, and NOT the token from the access/token field. 
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
 
-## Authors
+# Authors
 `/service/authors/`
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
@@ -139,7 +141,8 @@ Example response:
 }
 ```
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
-## Posts
+
+# Posts  
 `/service/authors/<author_id>/posts/`
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
@@ -251,7 +254,8 @@ Example response:
 | ---------- | --------------------| - | - |
 | ***GET*** | Gets the image of the IMAGE post at <post_id>, if it exists. Result is a binary image, and can be used in html img tags. <br> Example: \<img src="//service/authors/<author_id>/posts/<post_id>/image"><br> **NOTE: IT ONLY RETRIEVES THE IMAGE IF THE POST IS AN IMAGE POST i.e THE CONTENT OF THE POST IS A BASE64 ENCODED IMAGE STRING!** | | 
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
-## Comments
+
+# Comments
 `/service/authors/<author_id>/posts/<post_id>/comments/`
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
@@ -289,7 +293,8 @@ Example response:
 }
 ```
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
-## Likes
+
+# Likes
 `/service/authors/<author_id>/posts/<post_id>/likes`
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
@@ -347,7 +352,8 @@ Example response:
 }
 ```
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
-## Followers
+
+# Followers
 `/service/authors/<author_id>/followers/`
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
@@ -380,7 +386,8 @@ Example response:
 | ***PUT🔶*** | Adds <foreign_author_id> as a follower of <author_id>.  | | 
 | ***DELETE🔶*** | Removes <foreign_author_id> from the followers list of <author_id>. **NOTE:** Only <foreign_author_id> needs to be authorized to use this method. This is so then <foreign_author_id> can unfollow without needing <author_id>'s permission. | | 
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
-## Inbox
+
+# Inbox
 `/service/authors/<author_id>/inbox/`
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
@@ -421,7 +428,8 @@ Example response:
 #### [Object types and their respective formats](inbox_objects.org)
 
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
-## Friends
+
+# Friends
 `/service/authors/<author_id>/friends/`
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
