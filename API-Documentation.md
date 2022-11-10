@@ -81,6 +81,7 @@ Note here that the field `refresh` should be sent through the body, and is the t
 | ---------- | --------------------| - | - |
 | ***GET***(paginated) | Retrieves all the authors on the server |  | 
 
+Can be queried to search for author displayNames e.g. `/service/authors/?search=displayName`  
 Example response:
 ```json
 {
