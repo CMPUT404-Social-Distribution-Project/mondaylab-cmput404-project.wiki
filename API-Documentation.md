@@ -471,4 +471,4 @@ Example response:
 
 | Method | Description | required field |
 | -- | -- | -- |
-| POST   | connect host_name to this server |  host_nam (heroku host)|
+| POST   | connect host_name to this server.  This will give a response header with generated username and password that host_name can use on subsequent request to this server |  host_name (heroku host)|
