@@ -464,3 +464,11 @@ Example response:
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
 
 # Node
+
+````
+/service/node/<host_name>
+````
+
+| Method | Description | required field |
+| -- | -- | -- |
+| POST   | connect host_name to this server |  host_nam (heroku host)|
