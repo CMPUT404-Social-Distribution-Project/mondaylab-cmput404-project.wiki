@@ -7,7 +7,18 @@
 - [Inbox](#inbox)
 - [Friends](#friends)
 
-🔶 - requires authentication with JWT (JSON Web Tokens). Token is given in a HTTP response when author is initially registered.
+🔶 - requires authentication with JWT (JSON Web Tokens). Token is given in a HTTP response when author is initially registered. Methods that don't have this symbol uses HTTP Basic Authentication, and requires both nodes to have a node model in their database with matching username/password, e.g. in the Node1, the node model should be added by the admin, and the info is:
+```json
+  "host": "http://www.node2.com/service/",  // the api endpoint 
+  "username": "node1and2",                  // the username/password combo that will be used to authenticate
+  "password": "node1and2"                   // incoming requests, and to send with requests in the Authorization header
+```
+For Node2, the node model should look like this:
+```json
+  "host": "http://www.node1.com/service/",  // the api endpoint 
+  "username": "node1and2",                 
+  "password": "node1and2"                   
+```
 **NOTE:** Fields with a bracket next to them indicates their default values. If not stated, assume the default will be blank/empty string (this only applies for optional fields, required fields are just that; they cannot be blank) 
 
 # Authentication (local)
