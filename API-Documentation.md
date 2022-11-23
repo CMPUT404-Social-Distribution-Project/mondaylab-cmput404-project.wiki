@@ -395,8 +395,8 @@ Example response:
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
 | ***GET*** | Checks if <foreign_author_id> is friends with <author_id>. Returns a Boolean. | | 
-| ***PUT🔶*** | Adds <foreign_author_id> as a follower of <author_id>.  | | 
-| ***DELETE🔶*** | Removes <foreign_author_id> from the followers list of <author_id>. **NOTE:** Only <foreign_author_id> needs to be authorized to use this method. This is so then <foreign_author_id> can unfollow without needing <author_id>'s permission. | | 
+| ***PUT🔶*** | Adds <foreign_author_id> as a follower of <author_id>.  | Foreign_author's author object | 
+| ***DELETE*** | Removes <foreign_author_id> from the followers list of <author_id>. **NOTE:** Just requires node authentication | | 
 <hr style="height: 1px; margin: 0rem 0rem 2rem 0rem;"/>
 
 # Inbox
