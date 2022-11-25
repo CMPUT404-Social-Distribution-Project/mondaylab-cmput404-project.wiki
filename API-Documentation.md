@@ -272,7 +272,7 @@ Example response:
 |   Method   | Description | Required Fields | Optional Fields
 | ---------- | --------------------| - | - |
 | ***GET***(paginated) | Gets the comments of post <post_id> of author <author_id> | | 
-| ***POST🔶*** | Adds a comment to post <post_id> of author <author_id > | | **comment:** *max 200 char*  
+| ***POST🔶*** | Adds a comment to post <post_id> of author <author_id > | **author**, **type** | **comment:** *max 200 char*  
 
 Example response:
 ```json
