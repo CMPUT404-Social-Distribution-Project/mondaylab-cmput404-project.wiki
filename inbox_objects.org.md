@@ -1,4 +1,32 @@
-#####Follow/Friend Request
+##### Post
+```json
+{
+            "type": "post",
+            "title": "A test post!",
+            "id": "http://127.0.0.1:8000/authors/d5feb01d-934b-4d7f-9455-11596efc8fa8/posts/9fc6ae0b-c0a6-4af5-bf26-41f16c45d1d0",
+            "source": "http://127.0.0.1:8000/authors/d5feb01d-934b-4d7f-9455-11596efc8fa8/posts/9fc6ae0b-c0a6-4af5-bf26-41f16c45d1d0",
+            "origin": "http://127.0.0.1:8000/authors/d5feb01d-934b-4d7f-9455-11596efc8fa8/posts/9fc6ae0b-c0a6-4af5-bf26-41f16c45d1d0",
+            "description": "",
+            "contentType": "text/plain",
+            "content": "There's some stuff here.",
+            "categories": "",
+            "count": 0,
+            "comments": "http://127.0.0.1:8000/authors/d5feb01d-934b-4d7f-9455-11596efc8fa8/posts/9fc6ae0b-c0a6-4af5-bf26-41f16c45d1d0/comments",
+            "published": "2022-10-29T20:44:19.604440Z",
+            "visibility": "PUBLIC",
+            "unlisted": false,
+            "author": {
+                "id": "http://127.0.0.1:8000/authors/d5feb01d-934b-4d7f-9455-11596efc8fa8",
+                "host": "http://127.0.0.1:8000/",
+                "displayName": "ray",
+                "url": "http://127.0.0.1:8000/authors/d5feb01d-934b-4d7f-9455-11596efc8fa8",
+                "github": "",
+                "profileImage": "",
+                "type": "author"
+            }
+        }
+```
+##### Follow/Friend Request
 ```json
 {
     "type": "follow",      
@@ -24,7 +52,7 @@
     }
 }
 ```
-#####Comment
+##### Comment
 ```json
 {
     "type":"comment",
@@ -42,7 +70,7 @@
     "object":"http://127.0.0.1:5454/authors/9de17f29c12e8f97bcbbd34cc908f1baba40658e/posts/764efa883dda1e11db47671c4a3bbd9e"
 }
 ```
-#####Like
+##### Like
 ```json
  {  
     //  summary is optional
