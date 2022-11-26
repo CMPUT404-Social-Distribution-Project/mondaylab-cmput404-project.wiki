@@ -24,7 +24,7 @@
                 "profileImage": "",
                 "type": "author"
             }
-        }
+}
 ```
 ##### Follow/Friend Request
 ```json
