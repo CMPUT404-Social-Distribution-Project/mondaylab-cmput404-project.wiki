@@ -1,4 +1,4 @@
-## These are the objects and their respective fields that are needed for a successful POST to `/inbox/` 
+## These are the objects and their respective fields that are needed for a successful POST to `/inbox/`.  
 ##### Post
 ```json
 {
